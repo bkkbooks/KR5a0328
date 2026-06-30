@@ -1,0 +1,564 @@
+canonical_identifier: bkk:krp/KR5a0328/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5a0328/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上濟度章赦
+  date: '2015-08-28 23:46:52.349279'
+  source:
+    repository: kanripo
+    path: KR5a0328
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0328_000-CK-KZ-jye.yaml, hash: 'sha256:78c60f15d5619f08e5839a95a89d2b4de49bf849e77c857319518fab84b7198f'}
+  - {seq: 1, filename: KR5a0328_001-CK-KZ-jye.yaml, hash: 'sha256:ce5371e3085e1f99a9f1c43bc19932ece9a2e46ec86109973052647e106f02b7'}
+  - {seq: 2, filename: KR5a0328_002-CK-KZ-jye.yaml, hash: 'sha256:fae69cc45424756a94525de212973216846c3ef3283d77139b07e60e19a4a4d1'}
+  - {seq: 3, filename: KR5a0328_003-CK-KZ-jye.yaml, hash: 'sha256:209117c7147b78f686f8828a152b3f95e3f7f58fc6416293bec7fe7c3c306b80'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5a0328_001-CK-KZ-jye.markers.yaml, hash: 'sha256:4c2a04dfd8d3ea033a3212425ead357dd635969746d220a0add33a29d4b3bd4b'}
+  - {seq: 2, role: markers, filename: assets/KR5a0328_002-CK-KZ-jye.markers.yaml, hash: 'sha256:fc3057de6d7be3152367ec02846ebf9ff2b3beac36cc2db8270644b7f66f34bf'}
+  - {seq: 3, role: markers, filename: assets/KR5a0328_003-CK-KZ-jye.markers.yaml, hash: 'sha256:dfbb2e49232b5dcef6f2293f38351e5496df46d19f8424b84fe446a958dc254f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h2
+    span:
+    - body
+    - 0
+    - 657
+  label: 延生解厄章(七曜齋用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h3
+    span:
+    - body
+    - 657
+    - 1167
+  label: 謝土安宅章(安宅齋用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h4
+    span:
+    - body
+    - 1167
+    - 1762
+  label: 遣疫癘保病章
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h5
+    span:
+    - body
+    - 1762
+    - 2336
+  label: 收邪斷怪解厄保命章¶<md:KR5a0328_HFL_001-006b>
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h6
+    span:
+    - body
+    - 2336
+    - 2923
+  label: 保病解厄章(資福齋用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h7
+    span:
+    - body
+    - 2923
+    - 3453
+  label: 傳法授道祈恩謝過章(傳度用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h8
+    span:
+    - body
+    - 3453
+    - 3958
+  label: 謝罪祈雨章(雷霆齋合用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h9
+    span:
+    - body
+    - 3958
+    - 4488
+  label: 祈嗣章(祈嗣用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h10
+    span:
+    - body
+    - 4488
+    - 5006
+  label: 文昌祈祿章(祈祿用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h11
+    span:
+    - body
+    - 5006
+    - 5644
+  label: 延生解厄延夀章(祈壽用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h12
+    span:
+    - body
+    - 5644
+    - 6053
+  label: 謝罪祈晴章(祈晴用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h13
+    span:
+    - body
+    - 6053
+    - 6409
+  label: 禳火災章(禳災道場用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h14
+    span:
+    - body
+    - 6409
+    - 6712
+  label: 謝罪遣蝗保田章(禳蝗道場用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h15
+    span:
+    - body
+    - 6712
+    - 6712
+  label: 諸章官式(祈禳通用)
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h16
+    span:
+    - body
+    - 6712
+    - 6782
+  label: 保蠶
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h17
+    span:
+    - body
+    - 6782
+    - 6947
+  label: 保胎
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h18
+    span:
+    - body
+    - 6947
+    - 7003
+  label: 保男
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h19
+    span:
+    - body
+    - 7003
+    - 7100
+  label: 逐盜
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h20
+    span:
+    - body
+    - 7100
+    - 7181
+  label: 保六畜
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h21
+    span:
+    - body
+    - 7181
+    - 7308
+  label: 絶墓訟
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h22
+    span:
+    - body
+    - 7308
+    - 7441
+  label: 斷口舌¶<md:KR5a0328_HFL_001-024a>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h23
+    span:
+    - body
+    - 7441
+    - 7587
+  label: 除官訟
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h24
+    span:
+    - body
+    - 7587
+    - 7972
+  label: 飜呪詛
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h25
+    span:
+    - body
+    - 7972
+    - 8215
+  label: 除顛邪
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h26
+    span:
+    - body
+    - 8215
+    - 8323
+  label: 防刼盜
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h27
+    span:
+    - body
+    - 8323
+    - 8459
+  label: 利宅舍却虛耗
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h28
+    span:
+    - body
+    - 8459
+    - 8505
+  label: 保遠行
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h29
+    span:
+    - body
+    - 8505
+    - 8550
+  label: 保移徙¶<md:KR5a0328_HFL_001-028a>
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h30
+    span:
+    - body
+    - 8550
+    - 8586
+  label: 解𡨚愆
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ-jye_001-h31
+    span:
+    - body
+    - 8586
+    - 8797
+  label: 祈雪
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h2
+    span:
+    - body
+    - 0
+    - 1248
+  label: 破酆都開業道章(開度黃籙用)
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h3
+    span:
+    - body
+    - 1248
+    - 1699
+  label: 素車白馬章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h4
+    span:
+    - body
+    - 1699
+    - 2119
+  label: 開通道路章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h5
+    span:
+    - body
+    - 2119
+    - 2647
+  label: 攝召亡魂章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h6
+    span:
+    - body
+    - 2647
+    - 3131
+  label: 沐浴醫治章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h7
+    span:
+    - body
+    - 3131
+    - 3696
+  label: 溥度幽魂章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h8
+    span:
+    - body
+    - 3696
+    - 4159
+  label: 九煉生仙升度亡魂章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h9
+    span:
+    - body
+    - 4159
+    - 4658
+  label: 酆都赦罪章(明真齋用)
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h10
+    span:
+    - body
+    - 4658
+    - 5055
+  label: 沐浴煉度章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h11
+    span:
+    - body
+    - 5055
+    - 5345
+  label: 升度亡靈章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h12
+    span:
+    - body
+    - 5345
+    - 5689
+  label: 遷拔亡靈章(遷拔道場用)¶<md:KR5a0328_HFL_002-018a>
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h13
+    span:
+    - body
+    - 5689
+    - 6346
+  label: 蕩滌血湖章(血湖道場用)
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h14
+    span:
+    - body
+    - 6346
+    - 7306
+  label: 滅度煉尸生仙章(五煉生尸齋用)
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h15
+    span:
+    - body
+    - 7306
+    - 7640
+  label: 升度仙魂章師友命過用
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h16
+    span:
+    - body
+    - 7640
+    - 8109
+  label: 斷絶復連章(度星齋用)¶<md:KR5a0328_HFL_002-025a>
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h17
+    span:
+    - body
+    - 8109
+    - 8526
+  label: 啟告玄穹章(預修黃籙齋用)
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h18
+    span:
+    - body
+    - 8526
+    - 8998
+  label: 超凌祖玄解𡨚章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h19
+    span:
+    - body
+    - 8998
+    - 9358
+  label: 不經地獄章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h20
+    span:
+    - body
+    - 9358
+    - 9724
+  label: 南宫寄籍章
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ-jye_002-h21
+    span:
+    - body
+    - 9724
+    - 10167
+  label: 衆真監度章¶<md:KR5a0328_HFL_002-031b>
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0328_CK-KZ-jye_003-h2
+    span:
+    - body
+    - 0
+    - 901
+  label: 玉清大赦(開度黃籙用)
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0328_CK-KZ-jye_003-h3
+    span:
+    - body
+    - 901
+    - 1625
+  label: 青玄寶赦(青玄黃籙用)
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0328_CK-KZ-jye_003-h4
+    span:
+    - body
+    - 1625
+    - 2379
+  label: 玉皇上帝徽號寶赦九天齋用
+  type: section
+  level: 2
+hash: sha256:1479f1c50adac217730a3c72570858df44be7a406c2d135fbf0e84e0e8e4b1e9

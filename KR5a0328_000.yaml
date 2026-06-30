@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5a0328/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上濟度章赦
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-28 23:46:52.349279'
+  source:
+    repository: kanripo
+    path: KR5a0328/KR5a0328_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:babf268c0ab84c046a43d3a348172cb58a7e506399dff9ab5f6417310ac1b118

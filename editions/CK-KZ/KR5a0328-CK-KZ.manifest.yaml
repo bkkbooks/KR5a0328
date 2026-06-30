@@ -1,0 +1,65 @@
+canonical_identifier: bkk:krp/KR5a0328/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0328/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上濟度章赦
+  date: '2015-08-28 23:46:52.349279'
+  source:
+    repository: kanripo
+    path: KR5a0328
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0328_000-CK-KZ.yaml, hash: 'sha256:f0b5235a11ef8b80ad60bbf5d91edc99733bec51ddd2c26327f0900857941d55'}
+  - {seq: 1, filename: KR5a0328_001-CK-KZ.yaml, hash: 'sha256:3ce307fcf58084461c539ba64f0a36cc22f534cd0414bd4f57073996bcab04dc'}
+  - {seq: 2, filename: KR5a0328_002-CK-KZ.yaml, hash: 'sha256:6d80e07478aad95c425140f546575252b19c41817db887941f445854181c482c'}
+  - {seq: 3, filename: KR5a0328_003-CK-KZ.yaml, hash: 'sha256:7653812a84193ffffe5c88b43778ac32059ee65762c89e6d4f1422ce522f597a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5a0328_001-CK-KZ.markers.yaml, hash: 'sha256:9fc3a168d9e159f96ed80123cc01dc3b164ebce2c7cfeba2e55293f599214d10'}
+  - {seq: 2, role: markers, filename: assets/KR5a0328_002-CK-KZ.markers.yaml, hash: 'sha256:6c55d62b9ac30f9ddb1bf118432aff8239395eb41d8596361580b6cf1342108a'}
+  - {seq: 3, role: markers, filename: assets/KR5a0328_003-CK-KZ.markers.yaml, hash: 'sha256:63b882b2798ed68134e42dc571d07bbbb662a6d836100e2b7f30429b460b2b08'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5a0328_CK-KZ_01p001a
+    span:
+    - body
+    - 0
+    - 8968
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0328_CK-KZ_01p022a
+    span:
+    - body
+    - 0
+    - 10317
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5a0328_CK-KZ_01p045a
+    span:
+    - body
+    - 0
+    - 2409
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:85c73fa7a844da4ab2d11e083f257821e336990f1ffe9e2e6fabe645a705b738

@@ -1,0 +1,83 @@
+canonical_identifier: bkk:krp/KR5a0328/v1
+canonical_location: https://kanripo.org/bkk/KR5a0328/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太上濟度章赦
+  identifiers:
+    alt_id:
+    - DZ0316
+    - JY281
+  date: '2015-08-28 23:46:52.349279'
+  source:
+    repository: kanripo
+    path: KR5a0328
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0328_000.yaml, hash: 'sha256:babf268c0ab84c046a43d3a348172cb58a7e506399dff9ab5f6417310ac1b118'}
+  - {seq: 1, filename: KR5a0328_001.yaml, hash: 'sha256:ad17eda067500a1efa69e6c3e6604316089bb3e1ece9440aa62c4f75484a18ab'}
+  - {seq: 2, filename: KR5a0328_002.yaml, hash: 'sha256:9461eb1d90f380ada5a734ce9d58470f4ff96f9ef4957b71e9b03458f56986c1'}
+  - {seq: 3, filename: KR5a0328_003.yaml, hash: 'sha256:224cbc995a218e38ae9e5dfdac0e9908af98c85fa66de3a3c310c74e5608de07'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5a0328_001.markers.yaml, hash: 'sha256:a06e8d913028a7b71462faa2a50a3be55b0c9ffdc21d5c1ad196ea643f238c43'}
+  - {seq: 2, role: markers, filename: assets/KR5a0328_002.markers.yaml, hash: 'sha256:438d44f081f747fe0b1ef381be9dfdf263290accdfeb1388955783b636cd6fdb'}
+  - {seq: 3, role: markers, filename: assets/KR5a0328_003.markers.yaml, hash: 'sha256:8501db3a8c10f98f5802f6c762dac5156514e30e08b1efd8dee408227d8e69a6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5a0328_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 8978
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0328_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 10325
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5a0328_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 2419
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:ef623f1498efd5aa1b8cac3f53cebb54b1c2a10787017087afb8f96e845f1001
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
