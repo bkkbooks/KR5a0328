@@ -24,6 +24,7 @@ markers:
   - {type: line-break, offset: 1, content: '', id: KR5a0328_HFL_003-001a03}
   - {type: indent, offset: 1, content: 　　　, id: KR5a0328_krp_003-bkkind2}
   - {type: punctuation, offset: 5, content: (, id: KR5a0328_krp_003-bkkpn1}
+  - {type: voice, offset: 5, length: 5, name: note, id: n1}
   - {type: variant, offset: 7, length: 1, content: 黄, CK-KZ: 黃}
   - {type: variant, offset: 7, length: 1, content: 黄, YP-C: 黃}
   - {type: substitution, offset: 7, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
@@ -546,6 +547,7 @@ markers:
   - {type: variant, offset: 913, length: 1, content: 寳, YP-C: 寶}
   - {type: substitution, offset: 913, original: 寳, replacement: 寶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16794}}
   - {type: punctuation, offset: 915, content: (, id: KR5a0328_krp_003-bkkpn3}
+  - {type: voice, offset: 915, length: 5, name: note, id: n2}
   - {type: variant, offset: 917, length: 1, content: 黄, CK-KZ: 黃}
   - {type: variant, offset: 917, length: 1, content: 黄, YP-C: 黃}
   - {type: substitution, offset: 917, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
@@ -1001,6 +1003,7 @@ markers:
   - {type: variant, offset: 1651, length: 1, content: 寳, YP-C: 寶}
   - {type: substitution, offset: 1651, original: 寳, replacement: 寶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16794}}
   - {type: punctuation, offset: 1653, content: (, id: KR5a0328_krp_003-bkkpn5}
+  - {type: voice, offset: 1653, length: 4, name: note, id: n3}
   - {type: variant, offset: 1655, length: 1, content: 齊, CK-KZ: 齋}
   - {type: variant, offset: 1655, length: 1, content: 齊, YP-C: 齋}
   - {type: punctuation, offset: 1657, content: ), id: KR5a0328_krp_003-bkkpn6}
@@ -1440,4 +1443,4 @@ markers:
 
       ', id: KR5a0328_krp_003-bkkkrnewl197}
   back: []
-hash: sha256:27f0320a1c512d3c8fb7f8094e28ce9bd73acb91e5aa346cff00e623bad961d1
+hash: sha256:2723946eb023af9a19027fd69fd6b4dfa74e275064e60964bd056fc6d5c2442d

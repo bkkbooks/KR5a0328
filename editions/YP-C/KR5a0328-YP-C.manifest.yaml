@@ -28,9 +28,9 @@ assets:
   - {seq: 2, filename: KR5a0328_002-YP-C.yaml, hash: 'sha256:391ed9c0c5b27dae90c23861736d7ba7fa54fb0bcff3074fdaa62df4d69bb205'}
   - {seq: 3, filename: KR5a0328_003-YP-C.yaml, hash: 'sha256:72a134b81cb93800788eeff9a7cd159ba91dc72f78de519ecc5cf48e198bc087'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5a0328_001-YP-C.markers.yaml, hash: 'sha256:9bf226eae311bbccdcba465d5d64d76a966b8fb621b297e05a2914191ff0e331'}
-  - {seq: 2, role: markers, filename: assets/KR5a0328_002-YP-C.markers.yaml, hash: 'sha256:07ea3bff575424d9679ff935c05d343fdee098b246659632043f5eab6832ca7d'}
-  - {seq: 3, role: markers, filename: assets/KR5a0328_003-YP-C.markers.yaml, hash: 'sha256:5c9d64b3c18b0995479de5dfee59d87bb9906e0f58a68dd5e60287f197d77d30'}
+  - {seq: 1, role: markers, filename: assets/KR5a0328_001-YP-C.markers.yaml, hash: 'sha256:20886e3b22eda22f6990057872bf9fc0f56fbbbe468c69465ebf944fa9b6bac2'}
+  - {seq: 2, role: markers, filename: assets/KR5a0328_002-YP-C.markers.yaml, hash: 'sha256:7509d9eeeca24c9eb3c809009e6004d3e452f6b6385debdb3922a55c28b90047'}
+  - {seq: 3, role: markers, filename: assets/KR5a0328_003-YP-C.markers.yaml, hash: 'sha256:5d039457f78d516060cfc1013ea57a9dab53297fb3cb514281a803db99c83f90'}
 table_of_contents:
 - ref:
     seq: 1
@@ -62,4 +62,4 @@ table_of_contents:
   label: juan 003
   type: section
   level: 1
-hash: sha256:b0a4726157890d95068ca6f7edc67af5fe7254ddd01f14c3ef88452dffd399f5
+hash: sha256:5b21a63336418f6fefe00c05053c9ce4a6a727345ed146269e67ebc94bd6fabf

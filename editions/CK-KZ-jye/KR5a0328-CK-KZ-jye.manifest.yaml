@@ -27,8 +27,8 @@ assets:
   - {seq: 2, filename: KR5a0328_002-CK-KZ-jye.yaml, hash: 'sha256:fae69cc45424756a94525de212973216846c3ef3283d77139b07e60e19a4a4d1'}
   - {seq: 3, filename: KR5a0328_003-CK-KZ-jye.yaml, hash: 'sha256:209117c7147b78f686f8828a152b3f95e3f7f58fc6416293bec7fe7c3c306b80'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5a0328_001-CK-KZ-jye.markers.yaml, hash: 'sha256:4c2a04dfd8d3ea033a3212425ead357dd635969746d220a0add33a29d4b3bd4b'}
-  - {seq: 2, role: markers, filename: assets/KR5a0328_002-CK-KZ-jye.markers.yaml, hash: 'sha256:fc3057de6d7be3152367ec02846ebf9ff2b3beac36cc2db8270644b7f66f34bf'}
+  - {seq: 1, role: markers, filename: assets/KR5a0328_001-CK-KZ-jye.markers.yaml, hash: 'sha256:12109060345098c8215d995ac53a73640b1602f928b2819e36b16db6c5c6635e'}
+  - {seq: 2, role: markers, filename: assets/KR5a0328_002-CK-KZ-jye.markers.yaml, hash: 'sha256:5fc51fc07e6b8f6946e26c68e9542f297f0ad528fd54330297f58aa78cea4d94'}
   - {seq: 3, role: markers, filename: assets/KR5a0328_003-CK-KZ-jye.markers.yaml, hash: 'sha256:dfbb2e49232b5dcef6f2293f38351e5496df46d19f8424b84fe446a958dc254f'}
 table_of_contents:
 - ref:
@@ -561,4 +561,4 @@ table_of_contents:
   label: 玉皇上帝徽號寶赦九天齋用
   type: section
   level: 2
-hash: sha256:1479f1c50adac217730a3c72570858df44be7a406c2d135fbf0e84e0e8e4b1e9
+hash: sha256:2b4986cf1624853ae6674ac046bcf566fe093ca5ea6afc17bd26d351785ed999
